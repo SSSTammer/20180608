@@ -583,10 +583,10 @@ class GoldStrategyBacktest:
         
         plt.tight_layout()
         if hasattr(self, 'full_day') and self.total_time == 24*3600:
-            plt.savefig('/workspace/gold_strategy_full_day_results.png', dpi=150, bbox_inches='tight')
+            plt.savefig('gold_strategy_full_day_results.png', dpi=150, bbox_inches='tight')
             logger.info("Full day results plot saved to gold_strategy_full_day_results.png")
         else:
-            plt.savefig('/workspace/gold_strategy_results.png', dpi=150, bbox_inches='tight')
+            plt.savefig('gold_strategy_results.png', dpi=150, bbox_inches='tight')
             logger.info("Demo results plot saved to gold_strategy_results.png")
         plt.show()
 
